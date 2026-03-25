@@ -1,6 +1,6 @@
-# SuperBizAgent
+# AutoOps
 
-> 基于 Spring Boot + AI Agent 的智能问答与运维系统
+> 基于 Spring AI 的智能问答与运维系统
 
 ## 📖 项目简介
 
@@ -189,7 +189,5 @@ curl -X POST http://localhost:9900/api/chat \
 curl http://localhost:9900/milvus/health
 ```
 
+## 🌟报告示例
 
-**版本**: v1.0.0  
-**作者**: chief  
-**许可证**: MIT
